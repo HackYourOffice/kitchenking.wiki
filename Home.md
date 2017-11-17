@@ -6,4 +6,4 @@ Bildervorschläge:
 
 3. ![image 7](https://user-images.githubusercontent.com/33748912/32952554-ee6e57d4-cbad-11e7-8712-77fc200b3942.png)
 
-4. ![image 8](https://user-images.githubusercontent.com/33748912/32952557-f05b9958-cbad-11e7-8b28-87cbc6289a68.png)
+4. ![image 8](https://user-images.githubusercontent.com/33748912/32952900-e4482d1a-cbae-11e7-98a5-14b3318136b9.png)
